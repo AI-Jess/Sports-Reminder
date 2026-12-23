@@ -39,6 +39,371 @@
       }
     },
     {
+      "label": "Unrivaled",
+      "source": "saved_schedule",
+      "note": "2027 season (all games, times Central). Saved from the published schedule 2026-12-23; playoff dates and Mar 5 times not announced yet. Update if the schedule changes.",
+      "link": "https://www.unrivaled.basketball",
+      "games": [
+        {
+          "date": "2027-01-08",
+          "time": "18:00",
+          "matchup": "Phantom vs Mist",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "19:30",
+          "matchup": "Vinyl vs Breeze",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "21:00",
+          "matchup": "Rose vs Lunar Owls",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "22:30",
+          "matchup": "Hive vs Laces",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "18:00",
+          "matchup": "Mist vs Breeze",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "19:30",
+          "matchup": "Vinyl vs Phantom",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "21:00",
+          "matchup": "Hive vs Rose",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "22:30",
+          "matchup": "Laces vs Lunar Owls",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "18:30",
+          "matchup": "Vinyl vs Mist",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "20:00",
+          "matchup": "Lunar Owls vs Hive",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "18:30",
+          "matchup": "Rose vs Laces",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "20:00",
+          "matchup": "Breeze vs Phantom",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-22",
+          "time": "18:30",
+          "matchup": "Lunar Owls vs Breeze",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-22",
+          "time": "20:00",
+          "matchup": "Hive vs Mist",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "19:00",
+          "matchup": "Laces vs Vinyl",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "20:30",
+          "matchup": "Rose vs Phantom",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "13:00",
+          "matchup": "Mist vs Lunar Owls",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "14:30",
+          "matchup": "Breeze vs Hive",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-26",
+          "time": "18:30",
+          "matchup": "Phantom vs Laces",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-26",
+          "time": "20:00",
+          "matchup": "Rose vs Vinyl",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "18:30",
+          "matchup": "Hive vs Vinyl",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "20:00",
+          "matchup": "Lunar Owls vs Phantom",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "19:00",
+          "matchup": "Laces vs Mist",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "20:30",
+          "matchup": "Breeze vs Rose",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "19:00",
+          "matchup": "Phantom vs Hive",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "20:30",
+          "matchup": "Vinyl vs Lunar Owls",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-01",
+          "time": "18:30",
+          "matchup": "Laces vs Breeze",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-01",
+          "time": "20:00",
+          "matchup": "Rose vs Mist",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-05",
+          "time": "18:30",
+          "matchup": "Laces vs Hive",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-05",
+          "time": "20:00",
+          "matchup": "Breeze vs Lunar Owls",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-06",
+          "time": "19:00",
+          "matchup": "Mist vs Vinyl",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-06",
+          "time": "20:30",
+          "matchup": "Phantom vs Rose",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-07",
+          "time": "19:00",
+          "matchup": "Hive vs Breeze",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-07",
+          "time": "20:30",
+          "matchup": "Lunar Owls vs Laces",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-08",
+          "time": "18:30",
+          "matchup": "Mist vs Phantom",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-08",
+          "time": "20:00",
+          "matchup": "Vinyl vs Rose",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-12",
+          "time": "18:30",
+          "matchup": "Phantom vs Breeze",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-12",
+          "time": "20:00",
+          "matchup": "Vinyl vs Laces",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-13",
+          "time": "19:00",
+          "matchup": "Rose vs Hive",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-13",
+          "time": "20:30",
+          "matchup": "Lunar Owls vs Mist",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-15",
+          "time": "18:30",
+          "matchup": "Phantom vs Vinyl",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-15",
+          "time": "20:00",
+          "matchup": "Breeze vs Laces",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-18",
+          "time": "18:00",
+          "matchup": "Round 1",
+          "tv": "TNT, HBO Max",
+          "note": "1-on-1 Tournament"
+        },
+        {
+          "date": "2027-02-19",
+          "time": "18:30",
+          "matchup": "Round 2 & Quarterfinals",
+          "tv": "TNT, truTV, HBO Max",
+          "note": "1-on-1 Tournament"
+        },
+        {
+          "date": "2027-02-20",
+          "time": "17:00",
+          "matchup": "Semifinals & Final",
+          "tv": "TNT, truTV, HBO Max",
+          "note": "1-on-1 Tournament"
+        },
+        {
+          "date": "2027-02-23",
+          "time": "19:00",
+          "matchup": "Lunar Owls vs Rose",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-23",
+          "time": "20:30",
+          "matchup": "Mist vs Hive",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-26",
+          "time": "18:30",
+          "matchup": "Phantom vs Lunar Owls",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-26",
+          "time": "20:00",
+          "matchup": "Vinyl vs Hive",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-27",
+          "time": "16:00",
+          "matchup": "Laces vs Rose",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-27",
+          "time": "17:30",
+          "matchup": "Breeze vs Mist",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "19:00",
+          "matchup": "Lunar Owls vs Vinyl",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "20:30",
+          "matchup": "Hive vs Phantom",
+          "tv": "truTV, HBO Max"
+        },
+        {
+          "date": "2027-03-01",
+          "time": "18:30",
+          "matchup": "Rose vs Breeze",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-03-01",
+          "time": "20:00",
+          "matchup": "Mist vs Laces",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-03-05",
+          "time": null,
+          "matchup": "Breeze vs Vinyl",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-03-05",
+          "time": null,
+          "matchup": "Hive vs Lunar Owls",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-03-05",
+          "time": null,
+          "matchup": "Laces vs Phantom",
+          "tv": "TNT, truTV, HBO Max"
+        },
+        {
+          "date": "2027-03-05",
+          "time": null,
+          "matchup": "Mist vs Rose",
+          "tv": "TNT, truTV, HBO Max"
+        }
+      ]
+    },
+    {
       "label": "Girls' High School · Woodbury Royals",
       "source": "maxpreps",
       "team_name": "Woodbury",

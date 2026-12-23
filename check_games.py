@@ -212,6 +212,34 @@ def maxpreps_games(team: dict, date: str, debug: bool) -> list:
     return sorted(games, key=lambda g: g["tip"])
 
 
+def saved_schedule_games(league: dict, date: str, debug: bool) -> list:
+    """Games from a schedule saved in settings.json (for leagues with no feed
+    the job can read, like Unrivaled). Times are Central; null = not set yet."""
+    day = f"{date[:4]}-{date[4:6]}-{date[6:]}"
+    games = []
+    for g in league["games"]:
+        if g["date"] != day:
+            continue
+        if debug:
+            print(f"  [{league['label']}] saved {g}")
+        if g.get("time"):
+            tip = datetime.fromisoformat(f"{g['date']}T{g['time']}").replace(tzinfo=CENTRAL)
+            time = tip.strftime("%-I:%M %p") + " CT"
+        else:
+            tip, time = None, "time TBA"
+        note = g.get("note", "")
+        games.append({
+            "tip": tip,
+            "prefix": f"🏆 {note}: " if note else "",
+            "matchup": g["matchup"],
+            "time": time,
+            "tv": g.get("tv") or league.get("tv", ""),
+            "link": league.get("link"),
+        })
+    # Games with a set time first (in order), TBA ones last.
+    return sorted(games, key=lambda g: (g["tip"] is None, g["tip"] or datetime.max.replace(tzinfo=CENTRAL)))
+
+
 def find_games(date: str, debug: bool = False) -> list:
     """[(league label, [games])] for leagues that have games that day.
 
@@ -223,6 +251,8 @@ def find_games(date: str, debug: bool = False) -> list:
         try:
             if lg.get("source") == "maxpreps":
                 games = maxpreps_games(lg, date, debug)
+            elif lg.get("source") == "saved_schedule":
+                games = saved_schedule_games(lg, date, debug)
             else:
                 games = league_games(lg, fetch(lg, date), debug)
         except Exception as e:  # noqa: BLE001 — never let one source sink the reminder
@@ -285,7 +315,11 @@ def pregame(date: str, found: list, now: datetime, post: bool) -> None:
     if marker.exists():
         print("Pregame reminder already sent today")
         return
-    first = min(g["tip"] for _, games in found for g in games)
+    tips = [g["tip"] for _, games in found for g in games if g["tip"]]
+    if not tips:
+        print("No game times set yet today")
+        return
+    first = min(tips)
     minutes = (first - now).total_seconds() / 60
     lead = SETTINGS.get("pregame_minutes_before", 10)
     # Checks run every 15 min and GitHub can start them late, so send as soon
